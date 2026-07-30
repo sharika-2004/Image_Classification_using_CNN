@@ -136,11 +136,7 @@ The convolution layers automatically extracted important visual features such as
 ```text
 Assignment-9/
 │── Assignment-9.ipynb
-│── README.md
-└── images/
-    ├── accuracy_graph.png
-    ├── loss_graph.png
-    └── confusion_matrix.png
+└── README.md
 ```
 
 ---
