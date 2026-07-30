@@ -149,12 +149,4 @@ Assignment-9/
 - Perform hyperparameter tuning to optimize model performance.
 - Deploy the trained model as a web application using Streamlit or Flask.
 
----
 
-## Author
-
-**Omal Hari**
-
-B.Tech Computer Science and Engineering (Health Informatics)
-
-VIT Bhopal University
